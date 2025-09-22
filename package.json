@@ -1,0 +1,13 @@
+{
+  "name": "library-management",
+  "version": "1.0.0",
+  "description": "Hexad Assignment - Library Management",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "type": "module"
+}
